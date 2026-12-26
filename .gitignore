@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+data/
+datasets/
+checkpoints/
+*.nii
+*.nii.gz
+*.pth
+*.pt
+*.ckpt
+
+results/predictions/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MRI dataset
+data/
+datasets/
+*.nii
+*.nii.gz
+
+# Model artifacts
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Generated results
+results/predictions/
