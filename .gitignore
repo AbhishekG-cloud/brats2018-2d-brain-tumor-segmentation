@@ -11,7 +11,7 @@ checkpoints/
 *.pth
 *.pt
 *.ckpt
-
+*.csv
 results/predictions/
 
 
@@ -41,3 +41,5 @@ checkpoints/
 
 # Generated results
 results/predictions/
+
+reought.txt
